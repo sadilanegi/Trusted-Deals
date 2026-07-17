@@ -50,9 +50,7 @@ const Services = () => {
                 <p className="text-gray-500 leading-relaxed text-sm md:text-base">
                   {service.description}
                 </p>
-                <div className="mt-8 flex items-center text-accent font-semibold group-hover:translate-x-2 transition-transform duration-300 cursor-pointer text-sm uppercase tracking-wide">
-                  Explore <span className="ml-2">→</span>
-                </div>
+
               </motion.div>
             );
           })}

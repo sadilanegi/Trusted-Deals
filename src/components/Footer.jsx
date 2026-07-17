@@ -18,7 +18,7 @@ const Footer = () => {
             <p className="text-gray-400 mb-8 leading-relaxed text-sm">
               Your premium real estate partner in Mumbai. We provide transparent and trusted solutions for buying, selling, and renting properties.
             </p>
-            <div className="flex gap-4">
+            {/* <div className="flex gap-4">
               <a href="#" className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-accent hover:text-primary transition-all duration-300 hover:-translate-y-1 border border-white/10 hover:border-accent shadow-lg">
                 <FaFacebookF size={18} />
               </a>
@@ -31,7 +31,7 @@ const Footer = () => {
               <a href="#" className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center hover:bg-accent hover:text-primary transition-all duration-300 hover:-translate-y-1 border border-white/10 hover:border-accent shadow-lg">
                 <FaTwitter size={18} />
               </a>
-            </div>
+            </div> */}
           </div>
 
           {/* Quick Links */}
@@ -44,7 +44,7 @@ const Footer = () => {
               <li><a href="#home" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">Home</a></li>
               <li><a href="#about" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">About Us</a></li>
               <li><a href="#services" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">Our Services</a></li>
-              <li><a href="#testimonials" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">Testimonials</a></li>
+              {/* <li><a href="#testimonials" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">Testimonials</a></li> */}
               <li><a href="#contact" className="text-gray-400 hover:text-accent transition-colors text-sm flex items-center gap-2 before:content-[''] before:w-1.5 before:h-1.5 before:rounded-full before:bg-accent/50 hover:before:bg-accent">Contact Us</a></li>
             </ul>
           </div>
